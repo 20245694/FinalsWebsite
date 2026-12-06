@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find a Shop | KiloKita</title>
+  <meta name="description" content="Find junk shops near you in Baguio City and see each shop on the map.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="KiloKita home">
+      <span class="logo-slot"><img src="images/logo.png" alt="KiloKita logo" width="44" height="44"></span>
+      <span class="brand-name">KiloKita</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="find-a-shop.html" class="active" aria-current="page">Find a Shop</a>
+      <a href="price-board.html">Price Board</a>
+      <a href="sort-it-right.html">Sort It Right</a>
+      <a href="hazardous-waste.html">Hazardous Waste</a>
+      <details class="more-menu">
+        <summary>More</summary>
+        <ul>
+          <li><a href="about.html">About KiloKita</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="materials.html">Materials A&ndash;Z</a></li>
+          <li><a href="compost-it.html">Compost It</a></li>
+          <li><a href="videos.html">Watch &amp; Learn</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="list-your-shop.html">List Your Shop</a></li>
+          <li><a href="report-a-price.html">Report a Price</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="references.html">References</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="site-map.html">Site Map</a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <a class="btn btn-lime" href="list-your-shop.html">List your shop</a>
+  </header>
+
+  <main id="content" class="">
+    <h1>Find a Junk Shop</h1>
+    <p class="muted">3 shops found near Baguio City</p>
+    <p class="map-hint">Tap or click a shop to show its marker on the map.</p>
+
+    <div class="shop-layout">
+
+      <section class="shop-list" aria-label="Shop results">
+        <article class="shop">
+          <div class="shop-top">
+            <h2><a class="shop-link" href="#shop-1">1. Aling Nena's Kalakal Trading</a></h2>
+            <span class="badge open">Open now</span>
+          </div>
+          <p class="muted">0.4 km &middot; 12 Magsaysay Ave., Brgy. Magsaysay, Baguio City</p>
+          <p>PET &#8369;14 &middot; Cardboard &#8369;5 &middot; Aluminum &#8369;75</p>
+          <p class="map-cue" aria-hidden="true">Show on map &rarr;</p>
+        </article>
+
+        <article class="shop">
+          <div class="shop-top">
+            <h2><a class="shop-link" href="#shop-2">2. Tatay Digong Scrap &amp; Bottles</a></h2>
+            <span class="badge open">Open now</span>
+          </div>
+          <p class="muted">0.9 km &middot; 88 Military Cut-off Rd., Brgy. Pacdal, Baguio City</p>
+          <p>PET &#8369;13 &middot; Cardboard &#8369;4 &middot; Copper &#8369;420</p>
+          <p class="map-cue" aria-hidden="true">Show on map &rarr;</p>
+        </article>
+
+        <article class="shop">
+          <div class="shop-top">
+            <h2><a class="shop-link" href="#shop-3">3. Tung Tung Sahur Recyclers</a></h2>
+            <span class="badge closed">Closed</span>
+          </div>
+          <p class="muted">1.6 km &middot; 5 Irisan Rd., Brgy. Irisan, Baguio City</p>
+          <p>PET &#8369;15 &middot; Glass &#8369;1.50 each &middot; Iron &#8369;11</p>
+          <p class="map-cue" aria-hidden="true">Show on map &rarr;</p>
+        </article>
+      </section>
+
+      <section class="map-wrap" aria-label="Map of Baguio City">
+        <iframe
+          title="Live map of Baguio City"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=120.5500%2C16.3700%2C120.6400%2C16.4400&amp;layer=mapnik&amp;marker=16.4175%2C120.5975"
+          loading="lazy"></iframe>
+
+        <div class="selected-shop">
+          <h2>Aling Nena's Kalakal Trading</h2>
+          <p class="muted">12 Magsaysay Ave., Brgy. Magsaysay &middot; Mon&ndash;Sat, 7:00 AM &ndash; 6:00 PM &middot; 0917 555 0142</p>
+          <a class="btn btn-green" href="https://www.google.com/maps/dir/?api=1&amp;destination=16.4175%2C120.5975" target="_blank" rel="noopener">Get directions<span class="sr-only"> (opens Google Maps in a new tab)</span></a>
+          <a class="btn btn-outline" href="tel:+639175550142">Call shop</a>
+          <a class="btn btn-outline" href="report-a-price.html">Report a price change</a>
+        </div>
+
+        <div class="map-panel" id="shop-1">
+          <iframe
+            title="Map with a marker on Aling Nena's Kalakal Trading"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=120.5915%2C16.4119%2C120.6035%2C16.4199&amp;layer=mapnik&amp;marker=16.4175%2C120.5975"
+            loading="lazy"></iframe>
+          <div class="selected-shop">
+            <h2>Aling Nena's Kalakal Trading</h2>
+            <p class="muted">12 Magsaysay Ave., Brgy. Magsaysay &middot; Mon&ndash;Sat, 7:00 AM &ndash; 6:00 PM &middot; 0917 555 0142</p>
+            <a class="btn btn-green" href="https://www.google.com/maps/dir/?api=1&amp;destination=16.4175%2C120.5975" target="_blank" rel="noopener">Get directions<span class="sr-only"> (opens Google Maps in a new tab)</span></a>
+            <a class="btn btn-outline" href="tel:+639175550142">Call shop</a>
+            <a class="btn btn-outline" href="report-a-price.html">Report a price change</a>
+          </div>
+        </div>
+        <div class="map-panel" id="shop-2">
+          <iframe
+            title="Map with a marker on Tatay Berto Scrap &amp; Bottles"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=120.6045%2C16.4049%2C120.6165%2C16.4129&amp;layer=mapnik&amp;marker=16.4105%2C120.6105"
+            loading="lazy"></iframe>
+          <div class="selected-shop">
+            <h2>Tatay Digong Scrap &amp; Bottles</h2>
+            <p class="muted">88 Military Cut-off Rd., Brgy. Pacdal &middot; Mon&ndash;Sun, 6:00 AM &ndash; 5:00 PM &middot; 0918 555 0177</p>
+            <a class="btn btn-green" href="https://www.google.com/maps/dir/?api=1&amp;destination=16.4105%2C120.6105" target="_blank" rel="noopener">Get directions<span class="sr-only"> (opens Google Maps in a new tab)</span></a>
+            <a class="btn btn-outline" href="tel:+639185550177">Call shop</a>
+            <a class="btn btn-outline" href="report-a-price.html">Report a price change</a>
+          </div>
+        </div>
+        <div class="map-panel" id="shop-3">
+          <iframe
+            title="Map with a marker on GreenKilo Recyclers"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=120.5515%2C16.4139%2C120.5635%2C16.4219&amp;layer=mapnik&amp;marker=16.4195%2C120.5575"
+            loading="lazy"></iframe>
+          <div class="selected-shop">
+            <h2>Tung Tung Sahur Recyclers</h2>
+            <p class="muted">5 Irisan Rd., Brgy. Irisan &middot; Mon&ndash;Sat, 8:00 AM &ndash; 5:00 PM &middot; 0921 555 0199</p>
+            <a class="btn btn-green" href="https://www.google.com/maps/dir/?api=1&amp;destination=16.4195%2C120.5575" target="_blank" rel="noopener">Get directions<span class="sr-only"> (opens Google Maps in a new tab)</span></a>
+            <a class="btn btn-outline" href="tel:+639215550199">Call shop</a>
+            <a class="btn btn-outline" href="report-a-price.html">Report a price change</a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <aside class="callout" aria-labelledby="missing-title">
+      <div>
+        <h2 id="missing-title">Is your junk shop missing?</h2>
+        <p>Add it for free so neighbors can find you, or tell us if a price has changed.</p>
+      </div>
+      <div class="form-actions">
+        <a class="btn btn-lime" href="list-your-shop.html">List your shop</a>
+        <a class="btn btn-outline" href="report-a-price.html">Report a price change</a>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <div class="footer-logo"><img src="images/logo.png" alt="KiloKita logo" width="44" height="44"></div>
+          <span class="brand-name">KiloKita</span>
+        </div>
+        <p>Every Kilo Counts, Every Peso Matters.</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <a href="find-a-shop.html">Find a Shop</a>
+        <a href="price-board.html">Price Board</a>
+        <a href="list-your-shop.html">List Your Shop</a>
+        <a href="report-a-price.html">Report a Price</a>
+      </div>
+      <div class="footer-col">
+        <h2>Learn</h2>
+        <a href="sort-it-right.html">Sort It Right</a>
+        <a href="hazardous-waste.html">Hazardous Waste</a>
+        <a href="materials.html">Materials A&ndash;Z</a>
+        <a href="compost-it.html">Compost It</a>
+        <a href="videos.html">Watch &amp; Learn</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h2>About</h2>
+        <a href="about.html">About KiloKita</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="accessibility.html">Accessibility</a>
+        <a href="references.html">References</a>
+        <a href="site-map.html">Site Map</a>
+      </div>
+      <div class="footer-col">
+        <h2>Language</h2>
+        <a href="index.html" lang="en">English</a> | <a href="filipino.html" lang="fil">Filipino</a>
+        <p class="copyright">&copy; 2026 Kilo Kita - Dwein Markeen S. Calaunan</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

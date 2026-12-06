@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report a Price | KiloKita</title>
+  <meta name="description" content="Tell KiloKita about a new junk shop price so the Price Board stays accurate for everyone.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="KiloKita home">
+      <span class="logo-slot"><img src="images/logo.png" alt="KiloKita logo" width="44" height="44"></span>
+      <span class="brand-name">KiloKita</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="find-a-shop.html">Find a Shop</a>
+      <a href="price-board.html">Price Board</a>
+      <a href="sort-it-right.html">Sort It Right</a>
+      <a href="hazardous-waste.html">Hazardous Waste</a>
+      <details class="more-menu">
+        <summary class="active">More</summary>
+        <ul>
+          <li><a href="about.html">About KiloKita</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="materials.html">Materials A&ndash;Z</a></li>
+          <li><a href="compost-it.html">Compost It</a></li>
+          <li><a href="videos.html">Watch &amp; Learn</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="list-your-shop.html">List Your Shop</a></li>
+          <li><a href="report-a-price.html" class="active" aria-current="page">Report a Price</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="references.html">References</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="site-map.html">Site Map</a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <a class="btn btn-lime" href="list-your-shop.html">List your shop</a>
+  </header>
+
+  <main id="content">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">Report a Price</li>
+      </ol>
+    </nav>
+    <section class="page-intro">
+      <p class="pill-tag">KEEP PRICES FRESH</p>
+      <h1>Report a Price Change</h1>
+      <p class="lead">Saw a different price at a junk shop? Tell us in under a minute. Every report helps your neighbors get a fair deal.</p>
+    </section>
+
+    <div class="section grid-2">
+      <section class="form-card" aria-labelledby="price-form-title">
+        <h2 id="price-form-title" class="section-title">Price details</h2>
+        <form action="thank-you.html" method="get">
+          <div class="field">
+            <label for="p-shop">Junk shop <span class="req">(required)</span></label>
+            <select id="p-shop" name="shop" required>
+              <option value="">Choose a shop</option>
+              <option value="aling-nena">Aling Nena's Kalakal Trading</option>
+              <option value="tatay-berto">Tatay Berto Scrap &amp; Bottles</option>
+              <option value="greenkilo">GreenKilo Recyclers</option>
+              <option value="other">Another shop (write it in the notes)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="p-material">Material <span class="req">(required)</span></label>
+            <select id="p-material" name="material" required>
+              <option value="">Choose a material</option>
+              <option>PET plastic bottles</option>
+              <option>HDPE (shampoo, detergent)</option>
+              <option>Cardboard</option>
+              <option>Newspaper</option>
+              <option>Aluminum cans</option>
+              <option>Copper wire</option>
+              <option>Iron scrap</option>
+              <option>Glass bottles</option>
+            </select>
+          </div>
+          <div class="two-fields">
+            <div class="field">
+              <label for="p-price">New price in pesos <span class="req">(required)</span></label>
+              <input type="number" id="p-price" name="price" min="0" max="2000" step="0.25" aria-describedby="p-price-hint" required>
+              <span class="hint" id="p-price-hint">Price per kilo (or per piece for glass bottles).</span>
+            </div>
+            <div class="field">
+              <label for="p-date">Date you saw it <span class="req">(required)</span></label>
+              <input type="date" id="p-date" name="date" min="2026-01-01" required>
+            </div>
+          </div>
+          <fieldset>
+            <legend>I am a</legend>
+            <div class="check-grid">
+              <label><input type="radio" name="role" value="seller" checked> Seller</label>
+              <label><input type="radio" name="role" value="owner"> Shop owner</label>
+              <label><input type="radio" name="role" value="collector"> Collector</label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="p-notes">Notes</label>
+            <textarea id="p-notes" name="notes" rows="4" placeholder="Example: Price is for clean, crushed cans only."></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-green">Send report</button>
+            <button type="reset" class="btn btn-outline">Clear form</button>
+          </div>
+        </form>
+      </section>
+
+      <div>
+        <section class="panel" aria-labelledby="good-title">
+          <h2 id="good-title">What makes a good report?</h2>
+          <ul class="check-list">
+            <li>The exact price per kilo, not a range</li>
+            <li>The date you saw or were paid the price</li>
+            <li>Any condition, like &ldquo;clean only&rdquo; or &ldquo;crushed&rdquo;</li>
+          </ul>
+        </section>
+        <section class="panel section" aria-labelledby="current-title">
+          <h2 id="current-title">Current sample prices</h2>
+          <p>Compare your price with the board before you send it.</p>
+          <div class="form-actions">
+            <a class="btn btn-green" href="price-board.html">Open the Price Board</a>
+            <a class="btn btn-outline" href="price-list-print.html">Printable list</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <div class="footer-logo"><img src="images/logo.png" alt="KiloKita logo" width="44" height="44"></div>
+          <span class="brand-name">KiloKita</span>
+        </div>
+        <p>Every Kilo Counts, Every Peso Matters.</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <a href="find-a-shop.html">Find a Shop</a>
+        <a href="price-board.html">Price Board</a>
+        <a href="list-your-shop.html">List Your Shop</a>
+        <a href="report-a-price.html">Report a Price</a>
+      </div>
+      <div class="footer-col">
+        <h2>Learn</h2>
+        <a href="sort-it-right.html">Sort It Right</a>
+        <a href="hazardous-waste.html">Hazardous Waste</a>
+        <a href="materials.html">Materials A&ndash;Z</a>
+        <a href="compost-it.html">Compost It</a>
+        <a href="videos.html">Watch &amp; Learn</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h2>About</h2>
+        <a href="about.html">About KiloKita</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="accessibility.html">Accessibility</a>
+        <a href="references.html">References</a>
+        <a href="site-map.html">Site Map</a>
+      </div>
+      <div class="footer-col">
+        <h2>Language</h2>
+        <a href="index.html" lang="en">English</a> | <a href="filipino.html" lang="fil">Filipino</a>
+        <p class="copyright">&copy; 2026 Kilo Kita - Dwein Markeen S. Calaunan</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

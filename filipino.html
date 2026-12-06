@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filipino | KiloKita</title>
+  <meta name="description" content="Isang maikling gabay sa KiloKita sa wikang Filipino: maghanap ng junk shop, maghiwalay ng basura at kumita.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <!-- ===== LOGO (TOP LEFT) =====
+         Your logo file is images/logo.png.
+         To change it, replace that file and keep the same name. -->
+    <a class="brand" href="index.html" aria-label="KiloKita home">
+      <span class="logo-slot"><img src="images/logo.png" alt="KiloKita logo" width="44" height="44"></span>
+      <span class="brand-name">KiloKita</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="find-a-shop.html">Find a Shop</a>
+      <a href="price-board.html">Price Board</a>
+      <a href="sort-it-right.html">Sort It Right</a>
+      <a href="hazardous-waste.html">Hazardous Waste</a>
+      <!-- "More" menu: opens and closes with the HTML <details> element (no JavaScript) -->
+      <details class="more-menu">
+        <summary>More</summary>
+        <ul>
+          <li><a href="about.html">About KiloKita</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="materials.html">Materials A&ndash;Z</a></li>
+          <li><a href="compost-it.html">Compost It</a></li>
+          <li><a href="videos.html">Watch &amp; Learn</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="list-your-shop.html">List Your Shop</a></li>
+          <li><a href="report-a-price.html">Report a Price</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="references.html">References</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="site-map.html">Site Map</a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <a class="btn btn-lime" href="list-your-shop.html">List your shop</a>
+  </header>
+
+  <main id="content">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">Filipino</li>
+      </ol>
+    </nav>
+    <div lang="fil">
+      <section class="page-intro">
+        <p class="pill-tag">SA WIKANG FILIPINO</p>
+        <h1>KiloKita sa Filipino</h1>
+        <p class="lead">Gawing pera ang basura, isang kilo sa bawat pagkakataon. Libre, magaan sa data at puwedeng i-print.</p>
+      </section>
+
+      <section class="section prose" aria-labelledby="ano-title">
+        <h2 id="ano-title" class="section-title">Ano ang KiloKita?</h2>
+        <p>Ang KiloKita ay isang libreng website na tumutulong sa iyo na hanapin ang pinakamalapit na junk shop, alamin ang presyo kada kilo ng kalakal, at matutunan kung paano ihiwalay nang tama ang basura.</p>
+      </section>
+
+      <section class="section" aria-labelledby="paano-title">
+        <h2 id="paano-title" class="section-title">Paano gamitin</h2>
+        <ol class="step-list">
+          <li>
+            <h3>Maghanap</h3>
+            <p>Pumunta sa <a href="find-a-shop.html" lang="en">Find a Shop</a> para makita ang mga junk shop na malapit sa iyo at ang oras ng kanilang pagbubukas.</p>
+          </li>
+          <li>
+            <h3>Maghiwalay</h3>
+            <p>Banlawan ang mga bote, patagin ang mga karton at yupiin ang mga lata. Ilagay ang bawat uri sa sariling sako. Tingnan ang <a href="sort-it-right.html" lang="en">Sort It Right</a>.</p>
+          </li>
+          <li>
+            <h3>Kumita</h3>
+            <p>Tingnan ang <a href="price-board.html" lang="en">Price Board</a> para malaman ang presyo. Itanong muna sa junk shop ang presyo kada kilo bago timbangin ang iyong kalakal.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section grid-2" aria-label="Mga puwede at hindi puwedeng ibenta">
+        <div class="panel">
+          <h2>Mga puwedeng ibenta</h2>
+          <ul class="check-list">
+            <li>PET na bote (tubig at softdrinks)</li>
+            <li>Bote ng shampoo at sabong panlaba (HDPE)</li>
+            <li>Karton at dyaryo</li>
+            <li>Lata ng aluminyo</li>
+            <li>Kawad na tanso at bakal</li>
+            <li>Buong bote ng salamin</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h2>Huwag ibenta o itapon</h2>
+          <ul class="check-list cross-list">
+            <li>Baterya</li>
+            <li>Lumang cellphone, charger at iba pang e-waste</li>
+            <li>Gamit na mantika</li>
+            <li>Fluorescent at CFL na bumbilya</li>
+          </ul>
+          <p>Maaaring tumagas ang mga ito ng nakalalasong kemikal o magdulot ng sunog. Dalhin ang mga ito sa drop-off point.</p>
+          <div class="form-actions">
+            <a class="btn btn-green" href="hazardous-waste.html">Tingnan ang mga drop-off point</a>
+          </div>
+        </div>
+      </section>
+
+      <p class="note"><b>Paalala:</b> Ang mga pangalan ng junk shop at presyo sa site na ito ay halimbawa lamang (<span lang="en">sample data</span>). Laging kumpirmahin ang presyo sa junk shop bago magbenta.</p>
+
+      <aside class="callout" aria-labelledby="tulong-title">
+        <div>
+          <h2 id="tulong-title">Kailangan ng tulong?</h2>
+          <p>Magpadala ng mensahe sa Ingles o Filipino.</p>
+        </div>
+        <a class="btn btn-lime" href="contact.html">Makipag-ugnayan</a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <!-- ===== LOGO (FOOTER) =====
+             Uses the same images/logo.png on a small white badge
+             so it stays visible on the dark green footer. -->
+        <div class="footer-brand-row">
+          <div class="footer-logo"><img src="images/logo.png" alt="KiloKita logo" width="44" height="44"></div>
+          <span class="brand-name">KiloKita</span>
+        </div>
+        <p>Every Kilo Counts, Every Peso Matters.</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <a href="find-a-shop.html">Find a Shop</a>
+        <a href="price-board.html">Price Board</a>
+        <a href="list-your-shop.html">List Your Shop</a>
+        <a href="report-a-price.html">Report a Price</a>
+      </div>
+      <div class="footer-col">
+        <h2>Learn</h2>
+        <a href="sort-it-right.html">Sort It Right</a>
+        <a href="hazardous-waste.html">Hazardous Waste</a>
+        <a href="materials.html">Materials A&ndash;Z</a>
+        <a href="compost-it.html">Compost It</a>
+        <a href="videos.html">Watch &amp; Learn</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h2>About</h2>
+        <a href="about.html">About KiloKita</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="accessibility.html">Accessibility</a>
+        <a href="references.html">References</a>
+        <a href="site-map.html">Site Map</a>
+      </div>
+      <div class="footer-col">
+        <h2>Language</h2>
+        <a href="index.html" lang="en">English</a> | <a href="filipino.html" lang="fil">Filipino</a>
+        <p class="copyright">&copy; 2026 Kilo Kita - Dwein Markeen S. Calaunan</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

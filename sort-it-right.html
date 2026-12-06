@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sort It Right | KiloKita</title>
+  <meta name="description" content="Learn what to sell, how to prepare it and what to ask a junk shop about first.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="KiloKita home">
+      <span class="logo-slot"><img src="images/logo.png" alt="KiloKita logo" width="44" height="44"></span>
+      <span class="brand-name">KiloKita</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="find-a-shop.html">Find a Shop</a>
+      <a href="price-board.html">Price Board</a>
+      <a href="sort-it-right.html" class="active" aria-current="page">Sort It Right</a>
+      <a href="hazardous-waste.html">Hazardous Waste</a>
+      <details class="more-menu">
+        <summary>More</summary>
+        <ul>
+          <li><a href="about.html">About KiloKita</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="materials.html">Materials A&ndash;Z</a></li>
+          <li><a href="compost-it.html">Compost It</a></li>
+          <li><a href="videos.html">Watch &amp; Learn</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="list-your-shop.html">List Your Shop</a></li>
+          <li><a href="report-a-price.html">Report a Price</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="references.html">References</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="site-map.html">Site Map</a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <a class="btn btn-lime" href="list-your-shop.html">List your shop</a>
+  </header>
+
+  <main id="content" class="">
+    <div class="sort-head">
+      <h1>Sort It Right</h1>
+      <form class="search-pill wide" action="materials.html">
+        <label for="item" class="sr-only">Search an item</label>
+        <input type="text" id="item" name="item" value="Milk carton" list="item-suggestions">
+        <datalist id="item-suggestions">
+          <option value="PET bottle"></option>
+          <option value="Shampoo bottle (HDPE)"></option>
+          <option value="Cardboard box"></option>
+          <option value="Newspaper"></option>
+          <option value="Aluminum can"></option>
+          <option value="Glass bottle"></option>
+          <option value="Milk carton"></option>
+          <option value="Styrofoam"></option>
+        </datalist>
+        <button type="submit" class="btn btn-green">Search</button>
+      </form>
+    </div>
+    <p class="map-hint">Popular: <a href="materials.html#cartons">Milk carton</a> &middot; <a href="materials.html#plastics">PET bottle</a> &middot; <a href="materials.html#not-accepted">Styrofoam</a> &middot; <a href="hazardous-waste.html">Batteries</a></p>
+
+    <section class="cards-4" aria-label="Sorting guide">
+      <article class="card sell">
+        <h2>Sell it</h2>
+        <ul class="plain">
+          <li>PET bottles (water, soda)</li>
+          <li>HDPE bottles (shampoo, detergent)</li>
+          <li>Clean basins, pails and crates</li>
+          <li>Plastic chairs without metal parts</li>
+        </ul>
+      </article>
+
+      <article class="card prepare">
+        <h2>Prepare it</h2>
+        <ul class="plain">
+          <li>1. Empty and rinse</li>
+          <li>2. Remove caps and labels if you can</li>
+          <li>3. Crush or flatten to save space</li>
+          <li>4. Keep it dry and bagged by type</li>
+        </ul>
+      </article>
+
+      <article class="card ask">
+        <h2>Ask first</h2>
+        <ul class="plain">
+          <li>Candy wrappers and sachets</li>
+          <li>Styrofoam food boxes</li>
+          <li>Greasy takeout containers</li>
+          <li class="muted">Many junk shops won't buy these. Call the shop first.</li>
+        </ul>
+      </article>
+
+      <article class="card myth">
+        <p class="myth-label">MYTH VS FACT</p>
+        <h2>Myth: junk shops only take huge loads.</h2>
+        <p>Fact: many shops buy by the kilo, even a small sack. Check the Price Board and call ahead.</p>
+      </article>
+    </section>
+
+    <section class="section grid-2" aria-labelledby="bag-title">
+      <figure class="photo tall">
+        <img src="images/sort-bags-by-type.jpg" alt="Separate sacks of plastic bottles, cardboard and cans lined up by type" width="800" height="600" loading="lazy">
+        <figcaption>Bag each material on its own so the shop can weigh it fast.<span class="credit">Photo: Romeo Ranoco / Reuters</span></figcaption>
+      </figure>
+      <div class="panel">
+        <h2 id="bag-title">Bag it by type</h2>
+        <p>Junk shops pay a different price for each material. Mixed sacks take longer to check and often get the lowest price.</p>
+        <ul class="check-list">
+          <li>One sack for PET bottles, one for hard plastics</li>
+          <li>Flatten and tie cardboard and newspaper</li>
+          <li>Keep metals in their own box or sack</li>
+          <li>Keep paper dry, since many shops refuse wet paper</li>
+        </ul>
+        <p><a class="text-link" href="materials.html">Open the Materials A&ndash;Z guide</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <div class="footer-logo"><img src="images/logo.png" alt="KiloKita logo" width="44" height="44"></div>
+          <span class="brand-name">KiloKita</span>
+        </div>
+        <p>Every Kilo Counts, Every Peso Matters.</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <a href="find-a-shop.html">Find a Shop</a>
+        <a href="price-board.html">Price Board</a>
+        <a href="list-your-shop.html">List Your Shop</a>
+        <a href="report-a-price.html">Report a Price</a>
+      </div>
+      <div class="footer-col">
+        <h2>Learn</h2>
+        <a href="sort-it-right.html">Sort It Right</a>
+        <a href="hazardous-waste.html">Hazardous Waste</a>
+        <a href="materials.html">Materials A&ndash;Z</a>
+        <a href="compost-it.html">Compost It</a>
+        <a href="videos.html">Watch &amp; Learn</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h2>About</h2>
+        <a href="about.html">About KiloKita</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="accessibility.html">Accessibility</a>
+        <a href="references.html">References</a>
+        <a href="site-map.html">Site Map</a>
+      </div>
+      <div class="footer-col">
+        <h2>Language</h2>
+        <a href="index.html" lang="en">English</a> | <a href="filipino.html" lang="fil">Filipino</a>
+        <p class="copyright">&copy; 2026 Kilo Kita - Dwein Markeen S. Calaunan</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

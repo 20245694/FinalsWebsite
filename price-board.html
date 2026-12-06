@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Price Board | KiloKita</title>
+  <meta name="description" content="Sample junk shop prices per kilo for PET, cardboard, aluminum, copper and more, plus an earnings estimator.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="KiloKita home">
+      <span class="logo-slot"><img src="images/logo.png" alt="KiloKita logo" width="44" height="44"></span>
+      <span class="brand-name">KiloKita</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="find-a-shop.html">Find a Shop</a>
+      <a href="price-board.html" class="active" aria-current="page">Price Board</a>
+      <a href="sort-it-right.html">Sort It Right</a>
+      <a href="hazardous-waste.html">Hazardous Waste</a>
+      <details class="more-menu">
+        <summary>More</summary>
+        <ul>
+          <li><a href="about.html">About KiloKita</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="materials.html">Materials A&ndash;Z</a></li>
+          <li><a href="compost-it.html">Compost It</a></li>
+          <li><a href="videos.html">Watch &amp; Learn</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="list-your-shop.html">List Your Shop</a></li>
+          <li><a href="report-a-price.html">Report a Price</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="references.html">References</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="site-map.html">Site Map</a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <a class="btn btn-lime" href="list-your-shop.html">List your shop</a>
+  </header>
+
+  <main id="content" class="">
+    <h1>Price Board</h1>
+    <p class="muted">Sample prices &middot; Updated 4 Nov 2026, 8:15 AM by 63 shop owners</p>
+
+    <div class="price-layout">
+
+      <div class="table-card">
+        <table>
+          <caption class="sr-only">Today's junk shop prices</caption>
+          <thead>
+            <tr><th>Material</th><th>Price</th><th>vs last week</th><th>Prepare it</th></tr>
+          </thead>
+          <tbody>
+          <tr><td class="mat">PET plastic bottles</td><td class="pr">&#8369;14 / kg</td><td class="chg">+&#8369;1.00</td><td class="tip">Rinse, remove caps</td></tr>
+          <tr><td class="mat">HDPE (shampoo, detergent)</td><td class="pr">&#8369;18 / kg</td><td class="chg">No change</td><td class="tip">Rinse, drain, flatten</td></tr>
+          <tr><td class="mat">Cardboard</td><td class="pr">&#8369;5 / kg</td><td class="chg">+&#8369;0.50</td><td class="tip">Flatten, keep dry</td></tr>
+          <tr><td class="mat">Newspaper</td><td class="pr">&#8369;4 / kg</td><td class="chg">&minus;&#8369;0.50</td><td class="tip">Bundle with twine</td></tr>
+          <tr><td class="mat">Aluminum cans</td><td class="pr">&#8369;75 / kg</td><td class="chg">+&#8369;3.00</td><td class="tip">Empty and crush</td></tr>
+          <tr><td class="mat">Copper wire</td><td class="pr">&#8369;420 / kg</td><td class="chg">No change</td><td class="tip">Strip plastic if possible</td></tr>
+          <tr><td class="mat">Iron scrap</td><td class="pr">&#8369;11 / kg</td><td class="chg">&minus;&#8369;0.50</td><td class="tip">Separate from other metals</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <section class="estimator" id="estimator">
+        <h2>How much could I earn this week?</h2>
+        <form>
+          <label for="pet">PET bottles (kg)</label>
+          <input type="number" id="pet" value="6">
+          <label for="cardboard">Cardboard (kg)</label>
+          <input type="number" id="cardboard" value="10">
+          <label for="aluminum">Aluminum cans (kg)</label>
+          <input type="number" id="aluminum" value="1.5">
+
+          <div class="result">
+            <b>&#8369;246.50</b>
+            <span>estimated, keeping 17.5 kg of waste out of landfill</span>
+          </div>
+
+          <a class="btn btn-green" href="#estimate-breakdown">Estimate</a>
+          <a class="btn btn-outline" href="price-list-print.html">Print price list</a>
+
+          <div class="breakdown" id="estimate-breakdown">
+            <table class="mini-table">
+              <caption>How the estimate is computed</caption>
+              <thead>
+                <tr><th scope="col">Material</th><th scope="col">Kilos &times; price</th><th scope="col">Subtotal</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>PET bottles</td><td>6 kg &times; &#8369;14</td><td>&#8369;84.00</td></tr>
+                <tr><td>Cardboard</td><td>10 kg &times; &#8369;5</td><td>&#8369;50.00</td></tr>
+                <tr><td>Aluminum cans</td><td>1.5 kg &times; &#8369;75</td><td>&#8369;112.50</td></tr>
+              </tbody>
+              <tfoot>
+                <tr><th scope="row" colspan="2">Total (17.5 kg)</th><td>&#8369;246.50</td></tr>
+              </tfoot>
+            </table>
+            <p class="small muted">This is the math for the sample load above. For your own load, multiply your kilos by the price per kilo on the board.</p>
+            <p class="small"><a href="#estimator">Hide the breakdown</a></p>
+          </div>
+        </form>
+      </section>
+
+    </div>
+
+    <section class="section grid-2" aria-label="About these prices">
+      <div class="panel">
+        <h2>Where do these prices come from?</h2>
+        <p>Junk shop owners and sellers report the price per kilo they paid or were offered. Every shop sets its own price, and prices can change from week to week, which is why the board shows the change from last week. Call the shop before you haul a big load.</p>
+      </div>
+      <div class="panel">
+        <h2>Saw a different price?</h2>
+        <p>Help your neighbors by reporting it. It takes less than a minute.</p>
+        <div class="form-actions">
+          <a class="btn btn-green" href="report-a-price.html">Report a price change</a>
+          <a class="btn btn-outline" href="materials.html">Materials A&ndash;Z</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <div class="footer-logo"><img src="images/logo.png" alt="KiloKita logo" width="44" height="44"></div>
+          <span class="brand-name">KiloKita</span>
+        </div>
+        <p>Every Kilo Counts, Every Peso Matters.</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <a href="find-a-shop.html">Find a Shop</a>
+        <a href="price-board.html">Price Board</a>
+        <a href="list-your-shop.html">List Your Shop</a>
+        <a href="report-a-price.html">Report a Price</a>
+      </div>
+      <div class="footer-col">
+        <h2>Learn</h2>
+        <a href="sort-it-right.html">Sort It Right</a>
+        <a href="hazardous-waste.html">Hazardous Waste</a>
+        <a href="materials.html">Materials A&ndash;Z</a>
+        <a href="compost-it.html">Compost It</a>
+        <a href="videos.html">Watch &amp; Learn</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h2>About</h2>
+        <a href="about.html">About KiloKita</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="accessibility.html">Accessibility</a>
+        <a href="references.html">References</a>
+        <a href="site-map.html">Site Map</a>
+      </div>
+      <div class="footer-col">
+        <h2>Language</h2>
+        <a href="index.html" lang="en">English</a> | <a href="filipino.html" lang="fil">Filipino</a>
+        <p class="copyright">&copy; 2026 Kilo Kita - Dwein Markeen S. Calaunan</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

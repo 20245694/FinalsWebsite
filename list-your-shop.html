@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>List Your Shop | KiloKita</title>
+  <meta name="description" content="Junk shop owners can add their shop to KiloKita for free so more sellers in Baguio City can find them.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="KiloKita home">
+      <span class="logo-slot"><img src="images/logo.png" alt="KiloKita logo" width="44" height="44"></span>
+      <span class="brand-name">KiloKita</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="find-a-shop.html">Find a Shop</a>
+      <a href="price-board.html">Price Board</a>
+      <a href="sort-it-right.html">Sort It Right</a>
+      <a href="hazardous-waste.html">Hazardous Waste</a>
+      <details class="more-menu">
+        <summary class="active">More</summary>
+        <ul>
+          <li><a href="about.html">About KiloKita</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="materials.html">Materials A&ndash;Z</a></li>
+          <li><a href="compost-it.html">Compost It</a></li>
+          <li><a href="videos.html">Watch &amp; Learn</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="list-your-shop.html" class="active" aria-current="page">List Your Shop</a></li>
+          <li><a href="report-a-price.html">Report a Price</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="references.html">References</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="site-map.html">Site Map</a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <a class="btn btn-lime" href="list-your-shop.html">List your shop</a>
+  </header>
+
+  <main id="content">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">List Your Shop</li>
+      </ol>
+    </nav>
+    <section class="page-intro">
+      <p class="pill-tag">FOR JUNK SHOP OWNERS</p>
+      <h1>List Your Shop for Free</h1>
+      <p class="lead">Help sellers in your barangay find you. Add your shop&rsquo;s location, hours and the materials you buy. It takes about three minutes.</p>
+    </section>
+
+    <div class="section grid-2">
+      <section class="form-card" aria-labelledby="shop-form-title">
+        <h2 id="shop-form-title" class="section-title">Shop details</h2>
+        <p class="small muted">Fields marked <span class="req">(required)</span> must be filled in.</p>
+        <form action="thank-you.html" method="get" class="section">
+          <div class="field">
+            <label for="s-name">Shop name <span class="req">(required)</span></label>
+            <input type="text" id="s-name" name="shop" required>
+          </div>
+          <div class="two-fields">
+            <div class="field">
+              <label for="s-owner">Contact person <span class="req">(required)</span></label>
+              <input type="text" id="s-owner" name="owner" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="s-phone">Mobile number <span class="req">(required)</span></label>
+              <input type="tel" id="s-phone" name="phone" autocomplete="tel" placeholder="09XXXXXXXXX" pattern="09[0-9]{9}" aria-describedby="s-phone-hint" required>
+              <span class="hint" id="s-phone-hint">11 digits, starting with 09.</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="s-email">Email address</label>
+            <input type="email" id="s-email" name="email" autocomplete="email">
+          </div>
+          <div class="two-fields">
+            <div class="field">
+              <label for="s-street">Street address <span class="req">(required)</span></label>
+              <input type="text" id="s-street" name="street" autocomplete="address-line1" required>
+            </div>
+            <div class="field">
+              <label for="s-brgy">Barangay <span class="req">(required)</span></label>
+              <input type="text" id="s-brgy" name="barangay" list="barangays" required>
+              <datalist id="barangays">
+                <option value="Aurora Hill Proper"></option>
+                <option value="Bakakeng Central"></option>
+                <option value="Camp 7"></option>
+                <option value="Irisan"></option>
+                <option value="Loakan Proper"></option>
+                <option value="Pacdal"></option>
+                <option value="Pinsao Proper"></option>
+                <option value="Quezon Hill Proper"></option>
+              </datalist>
+            </div>
+          </div>
+
+          <fieldset>
+            <legend>Days open</legend>
+            <div class="check-grid">
+              <label><input type="checkbox" name="days" value="mon" checked> Monday</label>
+              <label><input type="checkbox" name="days" value="tue" checked> Tuesday</label>
+              <label><input type="checkbox" name="days" value="wed" checked> Wednesday</label>
+              <label><input type="checkbox" name="days" value="thu" checked> Thursday</label>
+              <label><input type="checkbox" name="days" value="fri" checked> Friday</label>
+              <label><input type="checkbox" name="days" value="sat" checked> Saturday</label>
+              <label><input type="checkbox" name="days" value="sun"> Sunday</label>
+            </div>
+          </fieldset>
+
+          <div class="two-fields">
+            <div class="field">
+              <label for="s-open">Opening time</label>
+              <input type="time" id="s-open" name="open" value="08:00">
+            </div>
+            <div class="field">
+              <label for="s-close">Closing time</label>
+              <input type="time" id="s-close" name="close" value="17:00">
+            </div>
+          </div>
+
+          <fieldset>
+            <legend>Materials you buy</legend>
+            <div class="check-grid">
+              <label><input type="checkbox" name="buys" value="pet"> PET bottles</label>
+              <label><input type="checkbox" name="buys" value="hdpe"> HDPE bottles</label>
+              <label><input type="checkbox" name="buys" value="hard-plastic"> Hard plastic</label>
+              <label><input type="checkbox" name="buys" value="cardboard"> Cardboard</label>
+              <label><input type="checkbox" name="buys" value="newspaper"> Newspaper</label>
+              <label><input type="checkbox" name="buys" value="white-paper"> White paper</label>
+              <label><input type="checkbox" name="buys" value="aluminum"> Aluminum cans</label>
+              <label><input type="checkbox" name="buys" value="copper"> Copper</label>
+              <label><input type="checkbox" name="buys" value="iron"> Iron and steel</label>
+              <label><input type="checkbox" name="buys" value="glass"> Glass bottles</label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="s-notes">Anything else sellers should know?</label>
+            <textarea id="s-notes" name="notes" rows="4" placeholder="Example: We pick up loads of 50 kg or more."></textarea>
+          </div>
+
+          <div class="field check-row">
+            <input type="checkbox" id="s-agree" name="agree" required>
+            <label for="s-agree">I own or manage this shop, and KiloKita may show these details on the site.</label>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-green">Submit my shop</button>
+            <button type="reset" class="btn btn-outline">Clear form</button>
+          </div>
+        </form>
+      </section>
+
+      <div>
+        <figure class="photo tall">
+          <img src="images/list-junk-shop.jpg" alt="The front of a neighborhood junk shop with sacks of bottles and stacks of cardboard" width="800" height="600" loading="lazy">
+          <figcaption>Neighborhood junk shops keep tons of material out of the landfill.<span class="credit">Source: Gil Calinga / Manila Standard</span></figcaption>
+        </figure>
+
+        <section class="panel section" aria-labelledby="why-list-title">
+          <h2 id="why-list-title">Why list on KiloKita?</h2>
+          <ul class="check-list">
+            <li>Free, with no fees or commissions</li>
+            <li>Sellers see your hours and phone number</li>
+            <li>Your shop appears on the map in Find a Shop</li>
+            <li>Cleaner, pre-sorted loads from informed sellers</li>
+          </ul>
+        </section>
+
+        <section class="panel section" aria-labelledby="next-title">
+          <h2 id="next-title">What happens next?</h2>
+          <ol class="step-list">
+            <li><h3>We check your details</h3><p>Our team may call to confirm your address.</p></li>
+            <li><h3>Your shop goes live</h3><p>Usually within three working days.</p></li>
+            <li><h3>Keep prices fresh</h3><p>Send updates anytime through <a href="report-a-price.html">Report a Price</a>.</p></li>
+          </ol>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <div class="footer-logo"><img src="images/logo.png" alt="KiloKita logo" width="44" height="44"></div>
+          <span class="brand-name">KiloKita</span>
+        </div>
+        <p>Every Kilo Counts, Every Peso Matters.</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <a href="find-a-shop.html">Find a Shop</a>
+        <a href="price-board.html">Price Board</a>
+        <a href="list-your-shop.html">List Your Shop</a>
+        <a href="report-a-price.html">Report a Price</a>
+      </div>
+      <div class="footer-col">
+        <h2>Learn</h2>
+        <a href="sort-it-right.html">Sort It Right</a>
+        <a href="hazardous-waste.html">Hazardous Waste</a>
+        <a href="materials.html">Materials A&ndash;Z</a>
+        <a href="compost-it.html">Compost It</a>
+        <a href="videos.html">Watch &amp; Learn</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h2>About</h2>
+        <a href="about.html">About KiloKita</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="accessibility.html">Accessibility</a>
+        <a href="references.html">References</a>
+        <a href="site-map.html">Site Map</a>
+      </div>
+      <div class="footer-col">
+        <h2>Language</h2>
+        <a href="index.html" lang="en">English</a> | <a href="filipino.html" lang="fil">Filipino</a>
+        <p class="copyright">&copy; 2026 Kilo Kita - Dwein Markeen S. Calaunan</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

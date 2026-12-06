@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessibility | KiloKita</title>
+  <meta name="description" content="How KiloKita is built to be usable by everyone, including people who use screen readers, keyboards or slow connections.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="KiloKita home">
+      <span class="logo-slot"><img src="images/logo.png" alt="KiloKita logo" width="44" height="44"></span>
+      <span class="brand-name">KiloKita</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="find-a-shop.html">Find a Shop</a>
+      <a href="price-board.html">Price Board</a>
+      <a href="sort-it-right.html">Sort It Right</a>
+      <a href="hazardous-waste.html">Hazardous Waste</a>
+      <details class="more-menu">
+        <summary class="active">More</summary>
+        <ul>
+          <li><a href="about.html">About KiloKita</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="materials.html">Materials A&ndash;Z</a></li>
+          <li><a href="compost-it.html">Compost It</a></li>
+          <li><a href="videos.html">Watch &amp; Learn</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="list-your-shop.html">List Your Shop</a></li>
+          <li><a href="report-a-price.html">Report a Price</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="references.html">References</a></li>
+          <li><a href="accessibility.html" class="active" aria-current="page">Accessibility</a></li>
+          <li><a href="site-map.html">Site Map</a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <a class="btn btn-lime" href="list-your-shop.html">List your shop</a>
+  </header>
+
+  <main id="content">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">Accessibility</li>
+      </ol>
+    </nav>
+    <section class="page-intro">
+      <p class="pill-tag">FOR EVERYONE</p>
+      <h1>Accessibility Statement</h1>
+      <p class="lead">KiloKita should work for every Filipino who sorts and sells, whatever their device, connection, age or ability. We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at Level AA.</p>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <h2 id="features-title" class="section-title">What we have done</h2>
+      <div class="grid-3">
+        <div class="panel">
+          <h3>Keyboard friendly</h3>
+          <p>Every link, menu, form and video can be used with the <kbd>Tab</kbd> and <kbd>Enter</kbd> keys. A &ldquo;Skip to content&rdquo; link appears when you first press <kbd>Tab</kbd>.</p>
+        </div>
+        <div class="panel">
+          <h3>Clear focus outlines</h3>
+          <p>A thick green outline shows exactly where you are on the page as you move with the keyboard.</p>
+        </div>
+        <div class="panel">
+          <h3>Screen reader support</h3>
+          <p>Pages use proper headings, landmarks and labels. Every photo has a text description, and decorative icons are hidden from screen readers.</p>
+        </div>
+        <div class="panel">
+          <h3>Readable colors</h3>
+          <p>Text and background colors meet the WCAG AA contrast ratio. Labels like &ldquo;Ask first&rdquo; always use words, not color alone.</p>
+        </div>
+        <div class="panel">
+          <h3>Works on any screen</h3>
+          <p>Layouts adjust to phones, tablets and computers, and you can zoom to 200% without losing content.</p>
+        </div>
+        <div class="panel">
+          <h3>Light on data</h3>
+          <p>No heavy scripts. Images load as you scroll and videos only load when you press play.</p>
+        </div>
+        <div class="panel">
+          <h3>Plain language</h3>
+          <p>Short sentences, local terms like <i lang="fil">kalakal</i> and <i lang="fil">bote</i>, and a <a href="filipino.html">guide in Filipino</a>.</p>
+        </div>
+        <div class="panel">
+          <h3>Less motion</h3>
+          <p>If your device is set to reduce motion, animations and slide effects on KiloKita are turned off.</p>
+        </div>
+        <div class="panel">
+          <h3>Print friendly</h3>
+          <p>Pages print without menus, and the <a href="price-list-print.html">printable price list</a> is made for paper.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section grid-2" aria-label="Limits and feedback">
+      <div class="panel">
+        <h2>Known limits</h2>
+        <ul class="check-list">
+          <li>The map comes from OpenStreetMap, so its controls are outside our control.</li>
+          <li>Captions on YouTube videos depend on the video creator.</li>
+          <li>Shop details and prices are sample data during this project stage.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h2>Tell us about a problem</h2>
+        <p>If something on KiloKita is hard to use, please tell us what page you were on and what happened. We will try to fix it.</p>
+        <div class="form-actions">
+          <a class="btn btn-green" href="contact.html">Report an accessibility problem</a>
+        </div>
+      </div>
+    </section>
+
+    <p class="small muted section">This statement follows the W3C&rsquo;s Web Content Accessibility Guidelines 2.2. See <a href="references.html#dev-sources">References</a>. Last reviewed: November 2026.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <div class="footer-logo"><img src="images/logo.png" alt="KiloKita logo" width="44" height="44"></div>
+          <span class="brand-name">KiloKita</span>
+        </div>
+        <p>Every Kilo Counts, Every Peso Matters.</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <a href="find-a-shop.html">Find a Shop</a>
+        <a href="price-board.html">Price Board</a>
+        <a href="list-your-shop.html">List Your Shop</a>
+        <a href="report-a-price.html">Report a Price</a>
+      </div>
+      <div class="footer-col">
+        <h2>Learn</h2>
+        <a href="sort-it-right.html">Sort It Right</a>
+        <a href="hazardous-waste.html">Hazardous Waste</a>
+        <a href="materials.html">Materials A&ndash;Z</a>
+        <a href="compost-it.html">Compost It</a>
+        <a href="videos.html">Watch &amp; Learn</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h2>About</h2>
+        <a href="about.html">About KiloKita</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="accessibility.html">Accessibility</a>
+        <a href="references.html">References</a>
+        <a href="site-map.html">Site Map</a>
+      </div>
+      <div class="footer-col">
+        <h2>Language</h2>
+        <a href="index.html" lang="en">English</a> | <a href="filipino.html" lang="fil">Filipino</a>
+        <p class="copyright">&copy; 2026 Kilo Kita - Dwein Markeen S. Calaunan</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
